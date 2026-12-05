@@ -254,10 +254,22 @@ nav > a:hover {
 .cards-explicaçao {
     display: flex;
     flex-wrap: nowrap;
-    justify-content: center;
+    justify-content: flex-start;
     overflow-x: auto;
-    padding: 20px;
-    gap: 20px;
+    padding: 30px 20px 20px;
+    gap: 40px;
+    cursor: grab;
+    user-select: none;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.cards-explicaçao::-webkit-scrollbar {
+    display: none;
+}
+
+.cards-explicaçao > .card {
+    flex-shrink: 0;
 }
 
 #container-mudas {
